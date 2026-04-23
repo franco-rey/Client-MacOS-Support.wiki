@@ -1,5 +1,7 @@
 # Quick Setup
 
+Download `macOS.zip` from the [release page](https://github.com/franco-rey/Client-MacOS-Support/releases/tag/0.1.1) or [here directly](https://github.com/franco-rey/Client-MacOS-Support/releases/download/0.1.1/MacOS.zip). 
+
 After downloading the application, you may find yourself with an error like these:
 
 <img width="267" height="312" alt="image" src="https://github.com/user-attachments/assets/e791e920-d2b0-43a2-82fd-cdb315ea146b" />
