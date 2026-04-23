@@ -1,1 +1,1 @@
-Welcome to the Client-MacOS-Support wiki!
+Welcome to the Client-MacOS-Support wiki! Checkout the quick start setup guide [here](https://github.com/franco-rey/Client-MacOS-Support/wiki/Setup).
